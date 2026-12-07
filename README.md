@@ -2,6 +2,8 @@
 
 **Global discovery, search, and analytics for public Telegram channels, groups, and bots.**
 
+English | [简体中文](./README.zh-CN.md)
+
 🌐 Website: [tgfind.io](https://tgfind.io) · 𝕏 Updates: [@songjian_dev](https://x.com/songjian_dev)
 
 > This repository is the public overview and feedback hub for **TGFind**. It does not contain source code.
